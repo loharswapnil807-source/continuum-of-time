@@ -109,7 +109,7 @@ Argos product photography, names, and trademarks belong to Argos Watches. The al
 
 ## License
 
-Released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+Released under the [MIT License](LICENSE).
 
 ---
 
