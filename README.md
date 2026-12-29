@@ -107,6 +107,10 @@ The GitHub Actions workflow **Verify and build** (`.github/workflows/site.yml`) 
 
 Argos product photography, names, and trademarks belong to Argos Watches. The alpine image is illustrative and sourced from Unsplash. Exact image URLs are recorded in `public/images/credits.json`. All watch geometry and dial textures in this project are generated locally.
 
+## License
+
+Released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+
 ---
 
 Built by [Swapnil Lohar](https://github.com/loharswapnil807-source) · [More projects](https://github.com/loharswapnil807-source?tab=repositories)
